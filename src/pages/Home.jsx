@@ -59,7 +59,7 @@ const [darkMode, setDarkMode] = useState(false);
       {/* Display website header */}
 <header className="header">
   <img
-    src="/assets/images/logo.svg"
+    src={`${import.meta.env.BASE_URL}assets/images/logo.svg`}
     alt="Extensions"
     className="header-logo"
   />
@@ -72,8 +72,8 @@ const [darkMode, setDarkMode] = useState(false);
   >
     <img
       src={darkMode
-        ? '/assets/images/icon-sun.svg'
-        : '/assets/images/icon-moon.svg'}
+  ? `${import.meta.env.BASE_URL}assets/images/icon-sun.svg`
+  : `${import.meta.env.BASE_URL}assets/images/icon-moon.svg`}
       alt=""
     />
   </button>

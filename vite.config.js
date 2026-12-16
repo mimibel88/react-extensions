@@ -1,7 +1,9 @@
-import react from '@vitejs/plugin-react'
-import { defineConfig } from 'vite'
+// Import React and Vite
+import react from '@vitejs/plugin-react';
+import { defineConfig } from 'vite';
 
-// https://vite.dev/config/
+// Configure Vite for GitHub Pages
 export default defineConfig({
   plugins: [react()],
-})
+  base: '/react-extensions/',
+});

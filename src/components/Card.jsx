@@ -11,7 +11,10 @@ function Card({ extension, handleToggle, handleRemove }) {
       <div className="card-content">
 
         {/* Display extension logo */}
-        <img src={extension.logo} alt={extension.name} />
+        <img
+  src={`${import.meta.env.BASE_URL}${extension.logo.replace('./', '')}`}
+  alt={extension.name}
+/>
 
         {/* Group name and description */}
         <div className="card-text">
