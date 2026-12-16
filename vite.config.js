@@ -2,8 +2,8 @@
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 
-// Configure Vite for GitHub Pages
+// Configure Vite for Netlify and GitHub Pages
 export default defineConfig({
   plugins: [react()],
-  base: '/react-extensions/',
+  base: process.env.NETLIFY ? '/' : '/react-extensions/',
 });
