@@ -1,0 +1,200 @@
+/* Style website header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+  padding: 1rem;
+  border-radius: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+/* Style website logo */
+.header-logo {
+  width: 11rem;
+}
+
+/* Style theme button */
+.theme-button {
+  background-color: #eeeeee;
+  border: none;
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+}
+
+/* Style theme icon */
+.theme-button img {
+  width: 1.5rem;
+  display: block;
+}
+
+/* Position heading and filter buttons */
+.extensions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+/* Style heading */
+h1 {
+  font-size: 2rem;
+}
+
+/* Style filter buttons container */
+.filter-buttons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+/* Style filter buttons */
+.filter-buttons button {
+  background-color: white;
+  color: #091540;
+  border: 0.0625rem solid #d6e2f5;
+  border-radius: 2rem;
+  padding: 0.6rem 1.25rem;
+}
+
+/* Style filter button hover */
+.filter-buttons button:hover {
+  background-color: #c72335;
+  color: white;
+}
+
+/* Style selected filter button */
+.filter-buttons .selected {
+  background-color: #c7231a;
+  color: white;
+  border-color: #c7231a;
+}
+
+/* Display cards using grid */
+.extensions-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+/* Style extension cards */
+.extension-card {
+  background-color: white;
+  border: 0.0625rem solid #d6e2f5;
+  border-radius: 1.25rem;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Position logo beside extension information */
+.card-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+/* Style extension logos */
+.extension-card img {
+  width: 3.75rem;
+  height: 3.75rem;
+  flex-shrink: 0;
+}
+
+/* Group extension name and description */
+.card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* Style extension names */
+.extension-card h2 {
+  font-size: 1.25rem;
+}
+
+/* Style extension descriptions */
+.extension-card p {
+  font-size: 1rem;
+  color: #535868;
+  line-height: 1.5;
+}
+
+/* Position remove button and toggle */
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+/* Style remove button */
+.remove-button {
+  background-color: white;
+  color: #091540;
+  border: 0.0625rem solid #c6c6c6;
+  border-radius: 2rem;
+  padding: 0.5rem 1rem;
+}
+
+/* Style remove button hover */
+.remove-button:hover {
+  background-color: #c72335;
+  color: white;
+}
+
+/* Display two columns on tablets */
+@media (max-width: 56rem) {
+  .extensions-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Style mobile layout */
+@media (max-width: 37.5rem) {
+  .extensions-container {
+    grid-template-columns: 1fr;
+  }
+
+  .extensions-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+/* Style dark mode background */
+body:has(.dark-mode) {
+  background: linear-gradient(180deg, #040918, #091540);
+  color: white;
+}
+
+/* Style dark mode header and cards */
+.dark-mode .header,
+.dark-mode .extension-card {
+  background-color: #202535;
+  border-color: #535868;
+}
+
+/* Style dark mode descriptions */
+.dark-mode .extension-card p {
+  color: #c6c6c6;
+}
+
+/* Style dark mode buttons */
+.dark-mode .theme-button,
+.dark-mode .filter-buttons button,
+.dark-mode .remove-button {
+  background-color: #2f364b;
+  color: white;
+  border-color: #535868;
+}
+
+/* Style dark mode selected button */
+.dark-mode .filter-buttons .selected {
+  background-color: #f25c54;
+  color: #091540;
+}
+/* Style logo in dark mode */
+.dark-mode .header-logo {
+  filter: brightness(0) invert(1);
+}

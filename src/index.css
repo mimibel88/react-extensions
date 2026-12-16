@@ -1,0 +1,42 @@
+/* Import Noto Sans font */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap');
+/* Reset default spacing */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Style body */
+body {
+  font-family: 'Noto Sans', sans-serif;
+  background: linear-gradient(180deg, #ebf2fc 0%, #eef8f9 100%);
+  color: #091540;
+  min-height: 100vh;
+}
+
+/* Style buttons */
+button {
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Style images */
+img {
+  max-width: 100%;
+}
+
+/* Style root container */
+#root {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Adjust spacing on mobile */
+@media (max-width: 37.5rem) {
+  #root {
+    padding: 1rem;
+  }
+}
